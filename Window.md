@@ -43,4 +43,4 @@ bool create(
 ウィンドウを生成します
 
 #### 引数
-[コンストラクタの引数](https://github.com/Yamamoto0773/Dx9Wrapper/wiki/_new#%E5%BC%95%E6%95%B0)
+[コンストラクタの引数](https://github.com/Yamamoto0773/Dx9Wrapper/wiki/Window#%E5%BC%95%E6%95%B0)
