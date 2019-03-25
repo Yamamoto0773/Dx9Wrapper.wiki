@@ -1,34 +1,75 @@
-`Graphic`クラスは、DirectXインターフェースの管理と描画に関する設定を提供します。
+# 概要
+
+`Graphic`クラスは、DirectXインターフェースの管理とさまざまな描画用関数を提供します。
 `Singleton`クラスを継承しているため、メンバ関数にアクセスする前に`GetInstance`を使ってインスタンスを取得して下さい。
 
-## ::Create
-```
-bool Create(
-  const WindowPimpl* const window,
-  Size size,
-  MultiSampleLv level=MultiSampleLv::_4SAMPLES
-);
-```
-### 概要
-DirectXインターフェースを構築し、描画ができる状態にする。
-### 引数
-**`window`**  
-描画対象のウィンドウの情報。`Window::getDetail`で取得できます。
+# メンバ関数
+## 構築
 
-**`size`**  
-描画する矩形領域のピクセル数。現在のウィンドウの大きさ(クライアント領域のピクセル数)と異なる場合、同じ大きさになるように描画結果が拡大縮小されます。フルスクリーン時、この引数は無視されます。ウィンドウモード時に`(0, 0)`を指定すると、現在のウィンドウと同じ大きさになります。
+|名前|概要|
+|---|---|
+|Create|DirectXインターフェースを構築する|
+|||
 
-**`level`**  
-ウィンドウ全体に適用されるアンチエイリアシングの強度。`dx9::MultiSampleLv`列挙体を使って指定します。数字が大きくなるほど効果が大きくなりますが、その分処理も重くなります。指定されたレベルのアンチエイリアシングにデバイスが対応していない場合は、そのデバイスが対応できる最大レベルのものが適用されます。
-
-### 戻り値
-構築に成功したら`true`、失敗したら`false`
-
-### 備考
-この関数が失敗している状態では、テクスチャやフォントの生成、描画などの関数が全て失敗します。
-また、この関数が成功しているかは`Graphic::isReady`を使っても調べることができます。
+## 画面の更新
+|名前|概要|
+|---|---|
+|StartDrawing|描画開始を宣言する|
+|EndDrawing|描画終了を宣言し、画面を更新する|
+|ClearRenderingTarget|画面をクリアする|
 
 
-### Draw
+## 描画の設定
+|||
+|---|---|
+|SetClearColor|画面をクリアするときの色を設定する|
+|SetBlendMode|ブレンドモードを設定する|
+|SetTextureSamplerState|テクスチャを描画するときの補間方法を設定する|
 
+
+
+## 図形の描画
+|名前|概要|
+|---|---|
+|DrawLine|線を描画する|
+|DrawRect|塗りつぶし矩形を描画する|
+|DrawRectFrame|矩形の枠線を描画する|
+|DrawCircle|円を描画する|
+|DrawCircleFrame|円の枠線を描画する|
+
+
+
+## マスク
+|名前|概要|
+|---|---|
+|StartMaskWriting|マスクへの書き込み開始を宣言する|
+|EndMaskWriting|マスクへの書き込み終了を宣言する|
+|SetMask|マスクを現在の描画に適用する|
+|RemoveMask|マスクを解除する|
+|ClearMask|マスクの内容をクリアする|
+|SetMaskType|マスクの種類を変更する|
+|GetMaskType|現在のマスクの種類を取得する|
+|SetRectMask|矩形領域のマスクを作成し、現在の描画に適用する|
+|SetCircleMask|円形領域のマスクを作成し、現在の描画に適用する|
+
+
+## レンダリングターゲット
+|名前|概要|
+|---|---|
+|CreateRenderingTarget|レンダリングターゲットを作成する|
+|SetRenderingTarget|描画対象を変更する|
+|GetTextureFromRT|レンダリングターゲットからテクスチャを取得する|
+|ResetRenderingTarget|描画対象をデフォルトに戻す|
+
+
+## 状態取得
+|名前|概要|
+|---|---|
+|IsReady|DirecXのインターフェースが構築できたか返す|
+|IsDrawable|現在描画できるか返す|
+|GetNumOfPixels|描画できるピクセル数を取得する|
+|GetMultiSampleLevel|アンチエイリアシングの強度を取得する|
+|GetMultiSampleQuality|アンチエイリアシングの品質を取得する|
+|GetDeviceType|構築したDirectXのデバイスの種類を取得する|
+|GetVertexProcessType|頂点処理の種類を取得する|
 
