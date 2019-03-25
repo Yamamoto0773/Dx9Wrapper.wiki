@@ -8,7 +8,7 @@
 
 |名前|概要|
 |---|---|
-|[Create](Graphics::Create)|DirectXインターフェースを構築する|
+|[Create](/Graphics::Create)|DirectXインターフェースを構築する|
 
 ### 画面の更新
 |名前|概要|
