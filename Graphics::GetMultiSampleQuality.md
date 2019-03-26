@@ -13,7 +13,7 @@ size_t GetMultiSampleQuality();
 アンチエイリアシングの品質
 
 ### 備考
-- `Graphics::Create`を呼び出す前にこの関数を呼び出した場合、戻り値は不定です。
+- `Graphics::Create`を呼び出す前にこの関数を呼び出した場合、戻り値は0です。
 
 
 
