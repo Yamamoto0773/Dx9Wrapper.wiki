@@ -13,7 +13,7 @@
 ### 画面の更新
 |名前|概要|
 |---|---|
-|[SartDrawing](../wiki/Graphics::SartDrawing)|描画開始を宣言する|
+|[StartDrawing](../wiki/Graphics::SartDrawing)|描画開始を宣言する|
 |[EndDrawing](../wiki/Graphics::EndDrawing)|描画終了を宣言し、画面を更新する|
 |[ClearRenderingTarget](../wiki/Graphics::ClearRenderingTarget)|画面をクリアする|
 
