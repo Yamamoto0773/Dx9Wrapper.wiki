@@ -14,5 +14,5 @@ size_t GetMultiSampleLevel();
 適用されている場合、2〜16の15段階でその強度を返す。
 
 ### 備考
-- `Graphics::Create`を呼び出す前にこの関数を呼び出した場合、戻り値は不定です。
+- `Graphics::Create`を呼び出す前にこの関数を呼び出した場合、戻り値は0です。
 
