@@ -22,7 +22,7 @@
 - [IsReady](../wiki/Graphics::IsReady)
 - [RemoveMask](../wiki/Graphics::RemoveMask)
 - [ResetRenderingTarget](../wiki/Graphics::ResetRenderingTarget)
-- [SartDrawing](../wiki/Graphics::SartDrawing)
+- [StartDrawing](../wiki/Graphics::StartDrawing)
 - [SetBlendMode](../wiki/Graphics::SetBlendMode)
 - [SetCircleMask](../wiki/Graphics::SetCircleMask)
 - [SetClearColor](../wiki/Graphics::SetClearColor)
