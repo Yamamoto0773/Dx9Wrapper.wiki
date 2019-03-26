@@ -19,7 +19,7 @@
 
 
 ### 描画の設定
-|||
+|名前|概要|
 |---|---|
 |[SetClearColor](../wiki/Graphics::SetClearColor)|画面をクリアするときの色を設定する|
 |[SetBlendMode](../wiki/Graphics::SetBlendMode)|ブレンドモードを設定する|
