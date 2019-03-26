@@ -1,4 +1,4 @@
-## Graphics
+## [Graphics](../wiki/Graphics)
 
 - [ClearMask](../wiki/Graphics::ClearMask)
 - [ClearRenderingTarget](../wiki/Graphics::ClearRenderingTarget)
