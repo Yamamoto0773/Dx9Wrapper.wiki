@@ -4,7 +4,7 @@
 Texture GetTextureFromRT(const RenderingTarget & rt);
 ````
 ### 効果
-レンダリングターゲットからテクスチャを取得する。
+レンダリングターゲットの内容を参照するテクスチャを取得する。
 
 ### 引数
 **`rt`**  
