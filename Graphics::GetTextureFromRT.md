@@ -11,7 +11,7 @@ Texture GetTextureFromRT(const RenderingTarget & rt);
 テクスチャを取得するレンダリングターゲット
 
 ### 戻り値
-レンダリングターゲットの内容を保持した`Texture`インスタンスを返します。
+レンダリングターゲットの内容を参照する`Texture`インスタンスを返します。
 `rt`が無効な場合は、空の`Texture`インスタンスを返します。
 
 ### 備考
