@@ -36,7 +36,7 @@
 
 ## [Window](../wiki/Window)
 - [コンストラクタ](../wiki/Window::コンストラクタ)
-- [デストラクタ](../wiki/Window::デストラクタ)
+- デストラクタ
 - [create](../wiki/Window::create)
 - [getDetail](../wiki/Window::getDetail)
 - [postDestruction](../wiki/Window::postDestruction)
