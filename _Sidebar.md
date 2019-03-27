@@ -32,3 +32,14 @@
 - [SetRenderingTarget](../wiki/Graphics::SetRenderingTarget)
 - [SetTextureSamplerState](../wiki/Graphics::SetTextureSamplerState)
 - [StartMaskWriting](../wiki/Graphics::StartMaskWriting)
+
+
+## [Window](../wiki/Window)
+- [コンストラクタ](../wiki/Window::コンストラクタ)
+- [デストラクタ](../wiki/Window::デストラクタ)
+- [create](../wiki/Window::create)
+- [getDetail](../wiki/Window::getDetail)
+- [postDestruction](../wiki/Window::postDestruction)
+- [update](../wiki/Window::update)
+
+
